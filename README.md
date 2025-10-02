@@ -1,4 +1,4 @@
-# React Todo Application
+# Vuejs Todo Application
 
 A modern, accessible Todo application built with VueJs and Tailwindcss, featuring real-time search, filtering, and offline support.
 
