@@ -1,44 +1,37 @@
 # React Todo Application
 
-A modern, accessible Todo application built with React and Material-UI, featuring real-time search, filtering, and offline support.
+A modern, accessible Todo application built with VueJs and Tailwindcss, featuring real-time search, filtering, and offline support.
 
 ## Features
 
-- ✨ Modern UI with Material-UI components
-- 🔍 Real-time search and filtering
+- ✅ Email/Password Authentication
+- ✅ Sign Up with validation
+- ✅ Sign In
+- ✅ Sign Out
+- ✅ Protected routes
+- ✅ Loading states
+- ✅ Error handling
+- ✅ Responsive design matching your UI theme
+- ✅ Gradient buttons and styling consistent 
+- 📝 CRUD operations for todos
+- 🏷️ Status tracking (Complete/Pending)
 - 📱 Responsive design
 - ♿ Accessibility features
 - 🔄 Offline support with localStorage
-- 🎨 Custom theme support
-- 📝 CRUD operations for todos
-- 🏷️ Status tracking (Complete/Pending)
+- 🔍 Real-time search and filtering
 
 ## Tech Stack
 
-- React 19
-- Material-UI (MUI) v7
+- Vue v3
 - Tailwind v4
-- React Router v7
+- firebase
 - Tanstack Query v5 / Axios v1
 - Vite
 - ESLint
 - pnpm
 
-## Project Structure
 
-```
-my-app/
-├── src/
-│   ├── components/     # Reusable UI components
-│   ├── pages/         # Page components
-│   ├── hooks/         # Custom React hooks
-│   ├── utils/         # Utility functions
-│   ├── assets/        # Static assets
-│   ├── App.jsx        # Root component
-│   ├── main.jsx       # Entry point
-│   └── theme.js       # MUI theme configuration
-├── public/            # Static files
-└── vite.config.js     # Vite configuration
+
 ```
 
 ## Getting Started
@@ -62,7 +55,7 @@ pnpm install
 pnpm run dev
 ```
 
-The application will be available at `http://localhost:5173`.
+The application will be available at `http://localhost:3001`.
 
 ## Available Scripts
 
@@ -149,10 +142,10 @@ The preview will be available at `http://localhost:4173`.
 
 ## Acknowledgments
 
-- Material-UI for the component library
+- Tailwindcss for the component library
 - Vite for the build tooling
-- React Router for navigation
-- Tanstack Query for data management
+- Vue-router for navigation
+- Axios for implementing endpoint
 
 ## API Documentation
 
@@ -182,27 +175,15 @@ This API is public and does not require authentication.
 ### Technical Limitations
 
 - No server-side validation
-- No user authentication
 
 ### Planned Features
 
-- [ ] User authentication and authorization
 - [ ] Due dates and reminders
 - [ ] Categories and tags
 - [ ] Dark mode support
 
-### Technical Improvements
 
-- [ ] Implement proper error boundaries
-- [ ] Implement proper data validation
-- [ ] Implement proper state management
-- [ ] Add proper documentation
 
-### Performance Improvements
-
-- [ ] Add proper lazy loading
-- [ ] Optimize bundle size
-- [ ] Implement proper error tracking
 
 ### UI/UX Improvements
 
